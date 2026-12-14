@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn Red Hat Enterprise Linux step by step with 200 fun levels, from install to advanced admin.">
+  <title>RHEL Quest - Learn Red Hat Linux, Level 1 to 200</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">R</span><h1>RHEL Quest</h1></div>
+    <div class="stats">
+      <span class="pill" id="stat-level">Level 1 / 200</span>
+      <span class="pill" id="stat-xp">XP 0</span>
+      <span class="pill rank" id="stat-rank">Newbie</span>
+    </div>
+  </header>
+  <div class="progress-total" aria-hidden="true"><i id="total-bar"></i></div>
+
+  <div class="layout">
+    <aside class="worlds" aria-label="Worlds">
+      <h2>10 Worlds</h2>
+      <ol id="world-list"></ol>
+      <button id="btn-reset" class="small danger" type="button">Reset progress</button>
+    </aside>
+
+    <main>
+      <section class="friend" aria-live="polite">
+        <div class="avatar" aria-hidden="true">R</div>
+        <div class="bubble">
+          <div class="friend-name">Rex, your RHEL buddy</div>
+          <p id="friend-say"></p>
+        </div>
+      </section>
+
+      <section class="card level-card">
+        <div class="meta" id="level-meta"></div>
+        <h2 id="level-title"></h2>
+
+        <div class="steps" aria-label="Steps">
+          <span class="step" id="dot-1">1 Learn</span>
+          <span class="step" id="dot-2">2 Try it</span>
+          <span class="step" id="dot-3">3 Understand</span>
+        </div>
+
+        <div class="step-box s1">
+          <h3><span class="num">1</span> Learn</h3>
+          <p id="level-learn"></p>
+        </div>
+
+        <div class="step-box s2">
+          <h3><span class="num">2</span> Try it</h3>
+          <p class="task"><strong>Mission:</strong> <span id="level-task"></span></p>
+          <div class="terminal" id="terminal" aria-label="Practice terminal">
+            <div id="term-out"></div>
+            <label class="prompt-line">
+              <span id="prompt" class="prompt">[student@rhel9 ~]$</span>
+              <input id="term-in" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" aria-label="Type your command">
+            </label>
+          </div>
+          <div class="actions">
+            <button id="btn-hint" type="button" class="btn-hint">Hint</button>
+            <button id="btn-answer" type="button" class="btn-ans">Show answer</button>
+          </div>
+        </div>
+
+        <div class="step-box s3" id="why-box" hidden>
+          <h3><span class="num">3</span> Understand: why this command?</h3>
+          <div class="cmd-big"><code id="why-cmd"></code></div>
+          <p id="why-text"></p>
+          <h4>Part by part</h4>
+          <ul id="why-parts" class="parts"></ul>
+          <button id="btn-next" type="button" class="primary">Next level</button>
+        </div>
+      </section>
+      <section class="card tutor" aria-label="Ask Rex">
+        <h3>Ask Rex, your AI tutor</h3>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div id="quiz-box" class="quiz" hidden>
+          <p id="quiz-q"></p>
+          <div id="quiz-opts" class="quiz-opts"></div>
+        </div>
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <input id="chat-in" type="text" maxlength="300" placeholder="Ask: what does -l mean?  /  hint  /  quiz me" aria-label="Ask Rex a question">
+          <button type="submit" class="btn-ask">Ask</button>
+        </form>
+        <div class="chips">
+          <button type="button" class="chip" data-q="hint">Give me a hint</button>
+          <button type="button" class="chip" data-q="why this command">Why this command?</button>
+          <button type="button" class="chip" data-q="quiz me">Quiz me</button>
+          <button type="button" class="chip" data-q="what is a pipe">What is a pipe?</button>
+        </div>
+      </section>
+      <p class="muted">Type <code>help</code> for tips. Commands are simulated and safe: nothing runs on your computer.</p>
+    </main>
+  </div>
+
+  <footer>RHEL Quest is an independent learning project. Not affiliated with or endorsed by Red Hat, Inc.</footer>
+
+  <script src="js/engine.js"></script>
+  <script src="js/levels/world01.js"></script>
+  <script src="js/levels/world02.js"></script>
+  <script src="js/levels/world03.js"></script>
+  <script src="js/levels/world04.js"></script>
+  <script src="js/levels/world05.js"></script>
+  <script src="js/levels/world06.js"></script>
+  <script src="js/levels/world07.js"></script>
+  <script src="js/levels/world08.js"></script>
+  <script src="js/levels/world09.js"></script>
+  <script src="js/levels/world10.js"></script>
+  <script src="js/why/why01.js"></script>
+  <script src="js/why/why02.js"></script>
+  <script src="js/why/why03.js"></script>
+  <script src="js/why/why04.js"></script>
+  <script src="js/why/why05.js"></script>
+  <script src="js/why/why06.js"></script>
+  <script src="js/why/why07.js"></script>
+  <script src="js/why/why08.js"></script>
+  <script src="js/why/why09.js"></script>
+  <script src="js/why/why10.js"></script>
+  <script src="js/tutor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

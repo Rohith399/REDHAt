@@ -1,0 +1,14 @@
+{
+  "name": "rhel-quest",
+  "version": "1.0.0",
+  "description": "A browser game that teaches Red Hat Enterprise Linux from install to advanced admin in 200 levels.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
