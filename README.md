@@ -2,7 +2,9 @@
 
 **Learn Red Hat Enterprise Linux (RHEL 9) by playing.** 200 levels take a complete beginner from the first install to advanced system administration. A friendly AI tutor named Rex helps on every level.
 
-> Play online: **https://rohith399.github.io/REDHATBOB/** (live after you publish, see [Publish on GitHub](#publish-on-github))
+> Play online: **https://rohith399.github.io/REDHAt/**
+>
+> Source code: https://github.com/Rohith399/REDHAt
 
 You type real Linux commands into a simulated terminal. Nothing runs on your computer, so it is completely safe to experiment.
 
