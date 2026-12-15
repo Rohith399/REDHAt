@@ -87,6 +87,8 @@ code { font-family: ui-monospace, Menlo, Consolas, monospace; background: rgba(0
 .actions { display: flex; gap: 10px; flex-wrap: wrap; }
 button { font: inherit; font-weight: 600; padding: 9px 18px; border-radius: 10px; border: 0; color: #fff; cursor: pointer; }
 .btn-hint { background: #7c3aed; } .btn-ans { background: #475569; }
+.btn-nav { background: transparent; border: 1px solid var(--border); color: var(--text); font-weight: 500; }
+.btn-nav[disabled] { opacity: .35; cursor: not-allowed; }
 button.primary { background: linear-gradient(90deg, #22c55e, #16a34a); font-size: 17px; padding: 11px 26px; margin-top: 6px; }
 button.small { padding: 5px 12px; font-size: 12px; background: transparent; border: 1px solid var(--border); color: var(--muted); }
 button.danger:hover { color: #ff8095; }

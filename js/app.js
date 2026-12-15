@@ -188,6 +188,8 @@
     $("prompt").textContent = w.prompt || "[student@rhel9 ~]$";
     $("why-box").hidden = true;
     $("btn-next").textContent = cur === TOTAL ? "Finish" : "Next level";
+    $("btn-prev").disabled = cur === 1;
+    $("btn-skip").disabled = cur === TOTAL;
     out.textContent = "";
     setStep(2);
     say(firstInWorld ? w.intro : pick(["Read the Learn box, then try the command in the terminal.", "Take your time. Typing it yourself is how it sticks.", "Stuck? Press Hint. No shame in that."]));
@@ -258,6 +260,19 @@
   });
   Array.prototype.forEach.call(document.querySelectorAll(".chip"), function (c) {
     c.addEventListener("click", function () { askRex(c.getAttribute("data-q")); });
+  });
+  $("btn-skip").addEventListener("click", function () {
+    if (cur >= TOTAL) return;
+    var skipped = cur;
+    if (!solved && cur === state.max) {
+      state.max = Math.min(state.max + 1, TOTAL + 1);
+      save();
+    }
+    goTo(cur + 1);
+    chatMsg("Skipped level " + skipped + " (no XP). Press Previous level any time to go back and practise it.", "rex");
+  });
+  $("btn-prev").addEventListener("click", function () {
+    if (cur > 1) goTo(cur - 1);
   });
   $("btn-answer").addEventListener("click", function () {
     line("Answer: " + levels[cur - 1].cmd, "line-info");
